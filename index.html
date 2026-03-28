@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>My Portfolio</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<div class="wikced" id="home">
+
+<header class="header">
+  <nav class="left-section">
+    <ul class="nav-list">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="right-section">
+    <div class="theme-toggle">
+      <input type="checkbox" id="toggle" />
+      <label for="toggle" class="toggle-label">
+        <span class="ball"></span>
+        <span class="moon">🌙</span>
+        <span class="sun">☀</span>
+      </label>
+    </div>
+    <div id="logo">
+      <img src="1727863477148.jpg" alt="Logo" class="logo-img" />
+    </div>
+  </div>
+</header>
+
+<section class="hero-container">
+    <div class="network-bg"></div>
+
+    <div class="hero-content">
+        <div class="text-side">
+            <h1 class="hero-name">Hello, <br> I'm <span>Kushal Bhatta</span></h1>
+            
+            <p class="hero-tagline">I am an <span>IT Student</span></p>
+
+            <a href="#about" class="btn-about">
+                About Me <i class="fa-solid fa-circle-arrow-down"></i>
+            </a>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/kushalbhatta09_?igsh=MW12ZDlwaHc1emxmNw==" target="_blank" class="icon-link">
+                    <img src="instagram-new.jpg" alt="Instagram" class="social-img">
+                </a>
+                <a href="https://www.tiktok.com/@kushalbhatta09" target="_blank" class="icon-link">
+                    <img src="8234841.png" alt="TikTok" class="social-img">
+                </a>
+                <a href="https://wa.me/9779743530874" target="_blank" class="icon-link">
+                    <img src="whats-app-logo-icon-yptjqd55sirx9ioo.png" alt="WhatsApp" class="social-img">
+                </a>
+                <a href="tel:+9779743530874" class="icon-link">
+                    <img src="phone-call-icon-png-24.jpg" alt="Phone" class="social-img">
+                </a>
+            </div>
+        </div>
+
+        <div class="image-side-no-frame">
+            <img src="7434187170435286037_avatar.png.jpg" alt="Kushal Bhatta Avatar" class="profile-img">
+        </div>
+    </div>
+</section>
+<!-- ABOUT SECTION -->
+<section class="about-section" id="about">
+  <div class="about-container-new">
+
+    <!-- LEFT SIDE TEXT -->
+    <div class="about-left">
+      <h2>About Me</h2>
+      <p>
+        Hello, I'm <span>Kushal Bhatta</span>, a passionate Computer Technology student from Kailali, Nepal.
+        I love building modern, creative, and user-friendly websites.
+      </p>
+
+      <!-- Experience Card -->
+      <div class="exp-box" onclick="toggleExperience()">
+        <h3>1+</h3>
+        <p>Years Experience</p>
+        <small>Digital Pathshala</small>
+
+        <!-- Hidden Experience -->
+        <div class="exp-details" id="expDetails">
+          <p>Nabil Bank – DSA Internship (6 months)</p>
+          <p>MERN Stack – 1 year</p>
+          <p>Digital Pathasala – 1 year</p>
+          <p>Web Tech – 1 year</p>
+          <p>Online Support – 1 year</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE IMAGE -->
+    <div class="about-right">
+      <div class="glow-ring">
+        <img src="1727863477148.jpg" alt="Profile">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECT SECTION (UPDATED SAME STYLE + GAP) -->
+<section class="projects-section" id="projects">
+  <h2 class="section-title">Projects</h2>
+
+  <!-- Project Box -->
+  <div class="project-box" onclick="toggleProjects()">
+    <h3>10+</h3>
+    <p>Projects</p>
+
+    <!-- Hidden Projects -->
+    <div class="project-details" id="projectDetails">
+      <div class="project-grid">
+        <div class="project-item"><span>E-commerce Website</span></div>
+        <div class="project-item"><span>Portfolio Website</span></div>
+        <div class="project-item"><span>Blog System</span></div>
+        <div class="project-item"><span>Login System</span></div>
+        <div class="project-item"><span>Chat App</span></div>
+        <div class="project-item"><span>Task Manager</span></div>
+        <div class="project-item"><span>Online Voting System</span></div>
+        <div class="project-item"><span>Weather App</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="skills-section" id="skills">
+
+  <h2 class="section-title">My Skills</h2>
+
+  <div class="skill-box">
+    <div class="left">
+      <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png">
+      <span>HTML</span>
+    </div>
+    <div class="right">
+      <div class="bar">
+        <div class="progress html"><span>90%</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="skill-box">
+    <div class="left">
+      <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png">
+      <span>CSS</span>
+    </div>
+    <div class="right">
+      <div class="bar">
+        <div class="progress css"><span>85%</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="skill-box">
+    <div class="left">
+      <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png">
+      <span>JavaScript</span>
+    </div>
+    <div class="right">
+      <div class="bar">
+        <div class="progress js"><span>75%</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="skill-box">
+    <div class="left">
+      <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png">
+      <span>Python</span>
+    </div>
+    <div class="right">
+      <div class="bar">
+        <div class="progress python"><span>70%</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="testimonials-section" id="testimonials">
+  <h2 class="section-title">What People Say About Me</h2>
+
+  <div class="testimonial-box">
+
+    <!-- CARD 1 -->
+    <div class="testimonial-card hidden">
+      <img src="1706925931021.jpg" class="test-img">
+      <h3>Kusum Bhatta</h3>
+
+      <div class="stars">★★★★★</div>
+
+      <p>
+        I’ve worked with Kushal on multiple projects. His creativity,
+        problem-solving skills, and attention to detail are truly impressive.
+        He delivers beyond expectations every time.
+      </p>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="testimonial-card hidden">
+      <img src="IMG-20260323-WA0000.jpg" class="test-img">
+      <h3>Prashant Joshi</h3>
+
+      <div class="stars">★★★★★</div>
+
+      <p>
+        Working with Kushal is always smooth and professional.
+        He builds modern, fast, and visually appealing websites.
+        Highly recommended developer.
+      </p>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="testimonial-card hidden">
+      <img src="Screenshot_2026-03-19-19-31-05-371_com.instagram.android-edit.jpg" class="test-img">
+      <h3>Ravi Shah</h3>
+
+      <div class="stars">★★★★★</div>
+
+      <p>
+        His attention to detail and UI design skills are outstanding.
+        One of the most reliable developers I’ve worked with.
+      </p>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="testimonial-card hidden">
+      <img src="Screenshot_2026-03-19-19-34-11-707_com.instagram.android-edit.jpg" class="test-img">
+      <h3>Kshitiz Bhatta</h3>
+
+      <div class="stars">★★★★★</div>
+
+      <p>
+        Creative, skilled, and very professional.
+        Kushal always delivers high-quality work with modern design trends.
+      </p>
+    </div>
+
+  </div>
+</section>
+<!-- CONTACT SECTION -->
+<section class="contact-section" id="contact">
+  <h2 class="section-title">Contact Me</h2>
+
+  <div class="contact-container">
+
+    <!-- LEFT INFO -->
+    <div class="contact-left hidden">
+      <h3>Get in Touch</h3>
+      <p>Feel free to contact me anytime. I will get back to you as soon as possible.</p>
+
+      <div class="contact-info">
+        <p>📞 +977 9743530874</p>
+        <p>📧 kushal@example.com</p>
+        <p>📍 Kailali, Nepal</p>
+      </div>
+
+      <div class="contact-socials">
+        <a href="#">🌐</a>
+        <a href="#">📷</a>
+        <a href="#">💬</a>
+      </div>
+    </div>
+
+    <!-- RIGHT FORM -->
+    <div class="contact-right hidden">
+      <form id="contactForm">
+        <div class="input-box">
+          <input type="text" required>
+          <label>Name</label>
+        </div>
+
+        <div class="input-box">
+          <input type="email" required>
+          <label>Email</label>
+        </div>
+
+        <div class="input-box">
+          <textarea required></textarea>
+          <label>Message</label>
+        </div>
+
+        <button type="submit" class="send-btn">Send Message</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+<script src="index.js"></script>
+</body>
+</html>
